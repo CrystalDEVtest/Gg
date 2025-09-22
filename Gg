@@ -1,0 +1,28 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        // Запрос значений a и b у пользователя
+        Console.Write("Введите значение a (a < b): ");
+        int a = int.Parse(Console.ReadLine());
+        
+        Console.Write("Введите значение b (a < b): ");
+        int b = int.Parse(Console.ReadLine());
+
+        // Проверка условия a < b
+        if (a >= b)
+        {
+            Console.WriteLine("Ошибка: a должно быть меньше b.");
+            return;
+        }
+
+        // Вывод таблицы степеней двойки
+        Console.WriteLine("Таблица степеней двойки от 2^{0} до 2^{1}:", a, b);
+        for (int i = a; i <= b; i++)
+        {
+            Console.WriteLine("2^{0} = {1}", i, Math.Pow(2, i));
+        }
+    }
+}
